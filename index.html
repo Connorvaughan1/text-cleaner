@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text Cleaner</title>
+<style>
+body{font-family:Arial;background:#e0e7ff;padding:30px}
+main{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea{width:100%;height:130px;padding:10px;box-sizing:border-box;margin:10px 0}
+button{padding:12px;background:#4338ca;color:white;border:0;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>Text Cleaner</h1>
+<textarea id="source" placeholder="Paste your text here"></textarea>
+<button onclick="clean()">Clean Text</button>
+<textarea id="output" placeholder="Cleaned text"></textarea>
+<button onclick="copyText()">Copy Result</button>
+<p id="message"></p>
+</main>
+<script>
+function clean(){
+output.value=source.value
+.trim()
+.replace(/[ \t]+/g," ")
+.replace(/\n{3,}/g,"\n\n");
+message.textContent="Text cleaned.";
+}
+async function copyText(){
+try{
+await navigator.clipboard.writeText(output.value);
+message.textContent="Copied successfully.";
+}catch(e){message.textContent="Clipboard unavailable.";}
+}
+</script>
+</body>
+</html>
