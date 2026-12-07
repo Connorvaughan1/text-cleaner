@@ -7,3 +7,5 @@ Make text cleaning and formatting more efficient.
 ## Key Benefits
 - Cleaner text formatting
 - Reduced unnecessary spaces
+## Future Improvements
+- Support additional text cleaning options.
