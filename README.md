@@ -9,3 +9,5 @@ Make text cleaning and formatting more efficient.
 - Reduced unnecessary spaces
 ## Future Improvements
 - Support additional text cleaning options.
+## Usage Tips
+Review the cleaned text before copying it.
