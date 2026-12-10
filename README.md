@@ -11,3 +11,5 @@ Make text cleaning and formatting more efficient.
 - Support additional text cleaning options.
 ## Usage Tips
 Review the cleaned text before copying it.
+## Testing Checklist
+- [ ] Verify cleaning results using text with extra spaces.
